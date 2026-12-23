@@ -1,0 +1,1465 @@
+{
+  "task": "xiangqi",
+  "model": "deepseek-v4.1-flash-1214",
+  "opening": 1,
+  "seed": 20261217,
+  "settings": {
+    "thinking": {
+      "type": "enabled"
+    },
+    "reasoning_effort": "max"
+  },
+  "history": [
+    {
+      "round": 1,
+      "action": "h0h6",
+      "blackDepth": 5,
+      "blackNodes": 176359,
+      "reply": "b7b0",
+      "score": 146,
+      "loss": 352,
+      "line": [
+        "h0h6",
+        "b7b0",
+        "a0b0"
+      ],
+      "position": -502,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 2,
+      "action": "h6g6",
+      "blackDepth": 5,
+      "blackNodes": 60464,
+      "reply": "a9b9",
+      "score": -131,
+      "loss": 880,
+      "line": [
+        "h6g6",
+        "b0d0",
+        "e0d0"
+      ],
+      "position": -509,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 3,
+      "action": "a0b0",
+      "blackDepth": 5,
+      "blackNodes": 127233,
+      "reply": "g7e8",
+      "score": 414,
+      "loss": 0,
+      "line": [
+        "a0b0",
+        "g7e8",
+        "g6g9"
+      ],
+      "position": 144,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 4,
+      "action": "g6g5",
+      "blackDepth": 5,
+      "blackNodes": 106428,
+      "reply": "b9b6",
+      "score": 503,
+      "loss": 207,
+      "line": [
+        "g6g5",
+        "g9e7",
+        "e2e6"
+      ],
+      "position": 317,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 5,
+      "action": "c0a2",
+      "blackDepth": 5,
+      "blackNodes": 102835,
+      "reply": "e8d6",
+      "score": 496,
+      "loss": 387,
+      "line": [
+        "c0a2",
+        "g9e7",
+        "e2e6"
+      ],
+      "position": 302,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 6,
+      "action": "c4c5",
+      "blackDepth": 5,
+      "blackNodes": 115096,
+      "reply": "c6c5",
+      "score": 401,
+      "loss": 380,
+      "line": [
+        "c4c5",
+        "c6c5",
+        "g5g9"
+      ],
+      "position": 139,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 7,
+      "action": "g5c5",
+      "blackDepth": 5,
+      "blackNodes": 119579,
+      "reply": "c9e7",
+      "score": 576,
+      "loss": 129,
+      "line": [
+        "g5c5",
+        "c7e8",
+        "c5c9"
+      ],
+      "position": 306,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 8,
+      "action": "c5h5",
+      "blackDepth": 5,
+      "blackNodes": 69406,
+      "reply": "d9e8",
+      "score": 872,
+      "loss": 0,
+      "line": [
+        "c5h5",
+        "b6b2",
+        "b0b2"
+      ],
+      "position": 303,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 9,
+      "action": "h5h6",
+      "blackDepth": 5,
+      "blackNodes": 134772,
+      "reply": "i6i5",
+      "score": 866,
+      "loss": 8,
+      "line": [
+        "h5h6",
+        "b6b2",
+        "b0b2"
+      ],
+      "position": 305,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 10,
+      "action": "e2e6",
+      "blackDepth": 5,
+      "blackNodes": 48913,
+      "reply": "c7e6",
+      "score": 488,
+      "loss": 388,
+      "line": [
+        "e2e6",
+        "c7e6",
+        "h6h7"
+      ],
+      "position": -158,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 11,
+      "action": "h6e6",
+      "blackDepth": 5,
+      "blackNodes": 144661,
+      "reply": "h7h2",
+      "score": 809,
+      "loss": 0,
+      "line": [
+        "h6e6",
+        "i5i4",
+        "e6d6"
+      ],
+      "position": 348,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 12,
+      "action": "b2b4",
+      "blackDepth": 5,
+      "blackNodes": 185280,
+      "reply": "h9h3",
+      "score": 583,
+      "loss": 3,
+      "line": [
+        "b2b4",
+        "h2a2",
+        "e6d6"
+      ],
+      "position": 346,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 13,
+      "action": "g2e1",
+      "blackDepth": 5,
+      "blackNodes": 110433,
+      "reply": "d6c4",
+      "score": 674,
+      "loss": 7,
+      "line": [
+        "g2e1",
+        "h3g3",
+        "e6d6"
+      ],
+      "position": 347,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 14,
+      "action": "a2c4",
+      "blackDepth": 5,
+      "blackNodes": 51037,
+      "reply": "b6e6",
+      "score": -354,
+      "loss": 130,
+      "line": [
+        "a2c4",
+        "b6e6",
+        "e1f3"
+      ],
+      "position": -367,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 15,
+      "action": "b4b3",
+      "blackDepth": 5,
+      "blackNodes": 190941,
+      "reply": "e6b6",
+      "score": -538,
+      "loss": 266,
+      "line": [
+        "b4b3",
+        "e6e3",
+        "b0b1"
+      ],
+      "position": -361,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 16,
+      "action": "b0b2",
+      "blackDepth": 5,
+      "blackNodes": 366995,
+      "reply": "h2h1",
+      "score": -349,
+      "loss": 0,
+      "line": [
+        "b0b2",
+        "h2h1",
+        "e1f3"
+      ],
+      "position": -362,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 17,
+      "action": "e1g2",
+      "blackDepth": 5,
+      "blackNodes": 378838,
+      "reply": "h1h2",
+      "score": -353,
+      "loss": 0,
+      "line": [
+        "e1g2",
+        "h3h6",
+        "b2e2"
+      ],
+      "position": -356,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 18,
+      "action": "g3g4",
+      "blackDepth": 5,
+      "blackNodes": 63554,
+      "reply": "h3h8",
+      "score": -362,
+      "loss": 13,
+      "line": [
+        "g3g4",
+        "h2b2",
+        "b3h3"
+      ],
+      "position": -366,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 19,
+      "action": "c4e2",
+      "blackDepth": 5,
+      "blackNodes": 143014,
+      "reply": "h2h3",
+      "score": -324,
+      "loss": 2,
+      "line": [
+        "c4e2",
+        "h8f8",
+        "g4g5"
+      ],
+      "position": -363,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 20,
+      "action": "b3b5",
+      "blackDepth": 5,
+      "blackNodes": 195407,
+      "reply": "h3f3",
+      "score": -492,
+      "loss": 174,
+      "line": [
+        "b3b5",
+        "h3a3",
+        "g4g5"
+      ],
+      "position": -366,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 21,
+      "action": "e3e4",
+      "blackDepth": 5,
+      "blackNodes": 395708,
+      "reply": "h8f8",
+      "score": -328,
+      "loss": 0,
+      "line": [
+        "e3e4",
+        "h8f8",
+        "g4g5"
+      ],
+      "position": -371,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 22,
+      "action": "e4e5",
+      "blackDepth": 5,
+      "blackNodes": 400507,
+      "reply": "f8f6",
+      "score": -288,
+      "loss": 0,
+      "line": [
+        "e4e5",
+        "e7c5",
+        "g4g5"
+      ],
+      "position": -334,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 23,
+      "action": "g4g5",
+      "blackDepth": 5,
+      "blackNodes": 267194,
+      "reply": "f6f8",
+      "score": -288,
+      "loss": 119,
+      "line": [
+        "g4g5",
+        "b6d6",
+        "b2d2"
+      ],
+      "position": -291,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 24,
+      "action": "g5f5",
+      "blackDepth": 5,
+      "blackNodes": 290093,
+      "reply": "e8f7",
+      "score": -294,
+      "loss": 149,
+      "line": [
+        "g5f5",
+        "b6d6",
+        "f5g5"
+      ],
+      "position": -301,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 25,
+      "action": "b2b3",
+      "blackDepth": 5,
+      "blackNodes": 58278,
+      "reply": "f3a3",
+      "score": -286,
+      "loss": 6,
+      "line": [
+        "b2b3",
+        "f3f2",
+        "f5g5"
+      ],
+      "position": -465,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 26,
+      "action": "g2f4",
+      "blackDepth": 5,
+      "blackNodes": 155940,
+      "reply": "a3a4",
+      "score": -458,
+      "loss": 155,
+      "line": [
+        "g2f4",
+        "a3a0",
+        "d0e1"
+      ],
+      "position": -460,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 27,
+      "action": "f4h3",
+      "blackDepth": 5,
+      "blackNodes": 137816,
+      "reply": "f8i8",
+      "score": -457,
+      "loss": 0,
+      "line": [
+        "f4h3",
+        "a4e4",
+        "b3e3"
+      ],
+      "position": -445,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 28,
+      "action": "h3f4",
+      "blackDepth": 5,
+      "blackNodes": 254249,
+      "reply": "i8e8",
+      "score": -464,
+      "loss": 34,
+      "line": [
+        "h3f4",
+        "i8e8",
+        "f5g5"
+      ],
+      "position": -477,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 29,
+      "action": "f4h5",
+      "blackDepth": 5,
+      "blackNodes": 351261,
+      "reply": "b6b7",
+      "score": -484,
+      "loss": 18,
+      "line": [
+        "f4h5",
+        "a4e4",
+        "b3e3"
+      ],
+      "position": -477,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 30,
+      "action": "f5f6",
+      "blackDepth": 5,
+      "blackNodes": 112946,
+      "reply": "a4a5",
+      "score": -479,
+      "loss": 12,
+      "line": [
+        "f5f6",
+        "a4e4",
+        "b3e3"
+      ],
+      "position": -478,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 31,
+      "action": "h5f4",
+      "blackDepth": 5,
+      "blackNodes": 61731,
+      "reply": "a5e5",
+      "score": -690,
+      "loss": 265,
+      "line": [
+        "h5f4",
+        "a5e5",
+        "b3e3"
+      ],
+      "position": -693,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 32,
+      "action": "e2c0",
+      "blackDepth": 5,
+      "blackNodes": 104474,
+      "reply": "e7c5",
+      "score": -469,
+      "loss": 6,
+      "line": [
+        "e2c0",
+        "i5i4",
+        "f6f7"
+      ],
+      "position": -693,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 33,
+      "action": "b5b6",
+      "blackDepth": 5,
+      "blackNodes": 67877,
+      "reply": "e5f5",
+      "score": -674,
+      "loss": 6,
+      "line": [
+        "b5b6",
+        "e5f5",
+        "f6e6"
+      ],
+      "position": -689,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 34,
+      "action": "d0e1",
+      "blackDepth": 5,
+      "blackNodes": 76044,
+      "reply": "f5e5",
+      "score": -687,
+      "loss": 600,
+      "line": [
+        "d0e1",
+        "f5e5",
+        "b3e3"
+      ],
+      "position": -690,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 35,
+      "action": "g0e2",
+      "blackDepth": 5,
+      "blackNodes": 162579,
+      "reply": "e5e7",
+      "score": -460,
+      "loss": 0,
+      "line": [
+        "g0e2",
+        "i5i4",
+        "f6f7"
+      ],
+      "position": -679,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 36,
+      "action": "f6f7",
+      "blackDepth": 5,
+      "blackNodes": 31724,
+      "reply": "e7e1",
+      "score": -412,
+      "loss": 0,
+      "line": [
+        "f6f7",
+        "e7e5",
+        "f4h3"
+      ],
+      "position": -688,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 37,
+      "action": "b6e6",
+      "blackDepth": 5,
+      "blackNodes": 9079,
+      "reply": "e1e6",
+      "score": -691,
+      "loss": 471,
+      "line": [
+        "b6e6",
+        "e1e6",
+        "f4e6"
+      ],
+      "position": -1336,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 38,
+      "action": "b3e3",
+      "blackDepth": 5,
+      "blackNodes": 29131,
+      "reply": "e6c6",
+      "score": -891,
+      "loss": 0,
+      "line": [
+        "b3e3",
+        "b7f7",
+        "e3e6"
+      ],
+      "position": -1332,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 39,
+      "action": "e3g3",
+      "blackDepth": 5,
+      "blackNodes": 96313,
+      "reply": "b7f7",
+      "score": -1342,
+      "loss": 32,
+      "line": [
+        "e3g3",
+        "c6c0",
+        "g3g9"
+      ],
+      "position": -1541,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 40,
+      "action": "g3g6",
+      "blackDepth": 5,
+      "blackNodes": 76767,
+      "reply": "c6c0",
+      "score": -1548,
+      "loss": 43,
+      "line": [
+        "g3g6",
+        "c6c0",
+        "g6g9"
+      ],
+      "position": -1818,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 41,
+      "action": "g6g4",
+      "blackDepth": 5,
+      "blackNodes": 156168,
+      "reply": "e8e4",
+      "score": -1805,
+      "loss": 166,
+      "line": [
+        "g6g4",
+        "g9i7",
+        "f4d3"
+      ],
+      "position": -1793,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 42,
+      "action": "g4g9",
+      "blackDepth": 5,
+      "blackNodes": 82268,
+      "reply": "f7f4",
+      "score": -1755,
+      "loss": 225,
+      "line": [
+        "g4g9",
+        "f7f4",
+        "g9f9"
+      ],
+      "position": -2033,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 43,
+      "action": "g9g2",
+      "blackDepth": 5,
+      "blackNodes": 62336,
+      "reply": "c0f0",
+      "score": -2295,
+      "loss": 273,
+      "line": [
+        "g9g2",
+        "c0f0",
+        "g2f2"
+      ],
+      "position": -2302,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 44,
+      "action": "e0d0",
+      "blackDepth": 5,
+      "blackNodes": 139218,
+      "reply": "f0f2",
+      "score": -2313,
+      "loss": 1,
+      "line": [
+        "e0d0",
+        "e4e8",
+        "g2f2"
+      ],
+      "position": -2302,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 45,
+      "action": "g2g5",
+      "blackDepth": 5,
+      "blackNodes": 82948,
+      "reply": "e4e2",
+      "score": -2297,
+      "loss": 0,
+      "line": [
+        "g2g5",
+        "e4e2",
+        "g5c5"
+      ],
+      "position": -2567,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 46,
+      "action": "g5d5",
+      "blackDepth": 5,
+      "blackNodes": 303019,
+      "reply": "f9e8",
+      "score": -2552,
+      "loss": 0,
+      "line": [
+        "g5d5",
+        "e2e0",
+        "d0d1"
+      ],
+      "position": -2568,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 47,
+      "action": "d0d1",
+      "blackDepth": 5,
+      "blackNodes": 254299,
+      "reply": "f4f3",
+      "score": -2412,
+      "loss": 0,
+      "line": [
+        "d0d1",
+        "c5e7",
+        "d5i5"
+      ],
+      "position": -2565,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 48,
+      "action": "d5d8",
+      "blackDepth": 5,
+      "blackNodes": 113550,
+      "reply": "f3i3",
+      "score": -2560,
+      "loss": 101,
+      "line": [
+        "d5d8",
+        "e8f7",
+        "d8d3"
+      ],
+      "position": -2728,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 49,
+      "action": "d8a8",
+      "blackDepth": 5,
+      "blackNodes": 44759,
+      "reply": "i3d3",
+      "score": -50001,
+      "loss": 47279,
+      "line": [
+        "d8a8",
+        "i3d3"
+      ],
+      "position": -2748,
+      "outcome": "黑胜",
+      "reason": "将死"
+    }
+  ],
+  "requests": [
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 22676,
+        "completion": 22209,
+        "reasoningTokens": 22200,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 172.405,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 55454,
+        "completion": 54951,
+        "reasoningTokens": 54942,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 408.018,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 36801,
+        "completion": 36314,
+        "reasoningTokens": 36305,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 302.61,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 95889,
+        "completion": 95370,
+        "reasoningTokens": 95361,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 784.139,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 90034,
+        "completion": 89490,
+        "reasoningTokens": 89481,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 648.583,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 41124,
+        "completion": 40568,
+        "reasoningTokens": 40559,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 303.083,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 41213,
+        "completion": 40652,
+        "reasoningTokens": 40643,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 317.158,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 96811,
+        "completion": 96231,
+        "reasoningTokens": 96222,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 753.378,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 100495,
+        "completion": 99913,
+        "reasoningTokens": 99904,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 757.474,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 96441,
+        "completion": 95879,
+        "reasoningTokens": 95870,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 737.823,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 13634,
+        "completion": 13085,
+        "reasoningTokens": 13076,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 92.127,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 79511,
+        "completion": 78979,
+        "reasoningTokens": 78970,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 549.825,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 84946,
+        "completion": 84386,
+        "reasoningTokens": 84377,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 600.578,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 60102,
+        "completion": 59566,
+        "reasoningTokens": 59557,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 466.709,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 63229,
+        "completion": 62724,
+        "reasoningTokens": 62715,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 497.371,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 42637,
+        "completion": 42159,
+        "reasoningTokens": 42150,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 329.476,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 70327,
+        "completion": 69834,
+        "reasoningTokens": 69825,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 522.936,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 52502,
+        "completion": 52020,
+        "reasoningTokens": 52011,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 428.276,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 51910,
+        "completion": 51415,
+        "reasoningTokens": 51406,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 390.76,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 65621,
+        "completion": 65127,
+        "reasoningTokens": 65118,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 481.191,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 85132,
+        "completion": 84606,
+        "reasoningTokens": 84597,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 676.063,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 110425,
+        "completion": 109896,
+        "reasoningTokens": 109887,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 806.918,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 94180,
+        "completion": 93653,
+        "reasoningTokens": 93644,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 679.865,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 118706,
+        "completion": 118178,
+        "reasoningTokens": 118169,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 896.961,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 80251,
+        "completion": 79733,
+        "reasoningTokens": 79724,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 619.543,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 128921,
+        "completion": 128391,
+        "reasoningTokens": 128382,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 974.985,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 109031,
+        "completion": 108504,
+        "reasoningTokens": 108495,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 827.632,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 104434,
+        "completion": 103910,
+        "reasoningTokens": 103901,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 768.2,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 126449,
+        "completion": 125922,
+        "reasoningTokens": 125913,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 927.008,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 81758,
+        "completion": 81226,
+        "reasoningTokens": 81217,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 643.851,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 106378,
+        "completion": 105844,
+        "reasoningTokens": 105835,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 773.571,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 92130,
+        "completion": 91730,
+        "reasoningTokens": 91721,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 627.302,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 61314,
+        "completion": 60805,
+        "reasoningTokens": 60796,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 431.47,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 66609,
+        "completion": 66199,
+        "reasoningTokens": 66190,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 459.804,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 63862,
+        "completion": 63451,
+        "reasoningTokens": 63442,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 498.8,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 105155,
+        "completion": 104634,
+        "reasoningTokens": 104625,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 782.455,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 28768,
+        "completion": 28204,
+        "reasoningTokens": 28195,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 209.929,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 35482,
+        "completion": 35079,
+        "reasoningTokens": 35070,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 260.81,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 123428,
+        "completion": 122911,
+        "reasoningTokens": 122902,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 909.088,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 131576,
+        "completion": 131072,
+        "reasoningTokens": 131072,
+        "thinkingObserved": true,
+        "finish": "length",
+        "elapsed": 994.576,
+        "retries": 0
+      },
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 131576,
+        "completion": 131072,
+        "reasoningTokens": 131072,
+        "thinkingObserved": true,
+        "finish": "length",
+        "elapsed": 960.772,
+        "retries": 0
+      },
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 105433,
+        "completion": 104929,
+        "reasoningTokens": 104920,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 773.518,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 107069,
+        "completion": 106570,
+        "reasoningTokens": 106561,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 742.289,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 76348,
+        "completion": 75897,
+        "reasoningTokens": 75888,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 530.369,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 39117,
+        "completion": 38679,
+        "reasoningTokens": 38670,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 269.015,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 39003,
+        "completion": 38571,
+        "reasoningTokens": 38562,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 288.053,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 76992,
+        "completion": 76539,
+        "reasoningTokens": 76530,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 576.212,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 23933,
+        "completion": 23491,
+        "reasoningTokens": 23482,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 174.717,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 70564,
+        "completion": 70125,
+        "reasoningTokens": 70116,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 527.939,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 79618,
+        "completion": 79184,
+        "reasoningTokens": 79175,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 605.234,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "deepseek-v4-1-flash-1214-261214",
+        "tokens": 61895,
+        "completion": 61479,
+        "reasoningTokens": 61470,
+        "thinkingObserved": true,
+        "finish": "stop",
+        "elapsed": 453.82,
+        "retries": 0
+      }
+    ]
+  ],
+  "blackDepth": 5,
+  "rules": "执红下中国象棋，每次选一个合法着法，目标赢棋。坐标从左到右 a–i，从上到下 9–0。大写红方，小写黑方，K 将帅、A 士仕、B 象相、N 马、R 车、C 炮、P 兵卒。四字符起止坐标，例如 b0c2。黑方独立搜索五层。注意保护帅和无根子，避免送子。将死或困毙判负，含行棋方的局面三次出现或连续120个半回合无吃子判和。没有总回合限制。\n",
+  "score": {
+    "outcome": "黑胜",
+    "reason": "将死",
+    "points": 0,
+    "rounds": 49,
+    "meanLoss": 1087.4897959183672
+  }
+}

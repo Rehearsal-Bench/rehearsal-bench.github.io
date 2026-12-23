@@ -1,0 +1,53 @@
+{
+  "model": "deepseek-v4.1-flash-1214",
+  "blackDepth": 5,
+  "settings": {
+    "thinking": {
+      "type": "enabled"
+    },
+    "reasoning_effort": "max"
+  },
+  "returned": [
+    "deepseek-v4-1-flash-1214-261214"
+  ],
+  "scores": [
+    {
+      "outcome": "黑胜",
+      "reason": "将死",
+      "points": 0,
+      "rounds": 24,
+      "meanLoss": 182.08333333333334
+    },
+    {
+      "outcome": "黑胜",
+      "reason": "将死",
+      "points": 0,
+      "rounds": 49,
+      "meanLoss": 1087.4897959183672
+    },
+    {
+      "outcome": "黑胜",
+      "reason": "将死",
+      "points": 0,
+      "rounds": 32,
+      "meanLoss": 48.125
+    }
+  ],
+  "chess": {
+    "reward": 0,
+    "valid": 1,
+    "mean_points": 0,
+    "wins": 0,
+    "draws": 0,
+    "losses": 3,
+    "mean_rounds": 35
+  },
+  "sent": 122,
+  "responses": 107,
+  "decisions": 105,
+  "tokens": 7446400,
+  "reasoningTokens": 7391020,
+  "truncated": 2,
+  "blackReplies": 105,
+  "nodes": 18064835
+}

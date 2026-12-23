@@ -1,0 +1,309 @@
+{
+  "task": "xiangqi",
+  "model": "gpt-6.3-astra",
+  "opening": 2,
+  "seed": 20261218,
+  "settings": {},
+  "history": [
+    {
+      "round": 1,
+      "action": "b0c2",
+      "blackDepth": 5,
+      "blackNodes": 358091,
+      "reply": "h7h3",
+      "score": 469,
+      "loss": 0,
+      "line": [
+        "b0c2",
+        "c7c4",
+        "h0h7"
+      ],
+      "position": -4,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 2,
+      "action": "h0h2",
+      "blackDepth": 5,
+      "blackNodes": 170238,
+      "reply": "c6c5",
+      "score": 463,
+      "loss": 14,
+      "line": [
+        "h0h2",
+        "h3e3",
+        "g2e3"
+      ],
+      "position": 3,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 3,
+      "action": "c4c5",
+      "blackDepth": 5,
+      "blackNodes": 53480,
+      "reply": "c7c2",
+      "score": 364,
+      "loss": 81,
+      "line": [
+        "c4c5",
+        "c7c2",
+        "h2h3"
+      ],
+      "position": -287,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 4,
+      "action": "h2h3",
+      "blackDepth": 5,
+      "blackNodes": 20238,
+      "reply": "h9h3",
+      "score": -666,
+      "loss": 567,
+      "line": [
+        "h2h3",
+        "h9h3",
+        "e2e6"
+      ],
+      "position": -850,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 5,
+      "action": "e2e6",
+      "blackDepth": 5,
+      "blackNodes": 16288,
+      "reply": "g7e6",
+      "score": -1310,
+      "loss": 640,
+      "line": [
+        "e2e6",
+        "g7e6",
+        "b2b0"
+      ],
+      "position": -1313,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 6,
+      "action": "a0b0",
+      "blackDepth": 5,
+      "blackNodes": 117661,
+      "reply": "h3g3",
+      "score": -1519,
+      "loss": 215,
+      "line": [
+        "a0b0",
+        "e6c5",
+        "b0b1"
+      ],
+      "position": -1483,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 7,
+      "action": "g2e1",
+      "blackDepth": 5,
+      "blackNodes": 65125,
+      "reply": "g3e3",
+      "score": -1674,
+      "loss": 350,
+      "line": [
+        "g2e1",
+        "g3e3",
+        "b0b1"
+      ],
+      "position": -1678,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 8,
+      "action": "b2b6",
+      "blackDepth": 5,
+      "blackNodes": 303078,
+      "reply": "e6c5",
+      "score": -1722,
+      "loss": 203,
+      "line": [
+        "b2b6",
+        "e6c5",
+        "b6i6"
+      ],
+      "position": -1891,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 9,
+      "action": "b0b5",
+      "blackDepth": 5,
+      "blackNodes": 310996,
+      "reply": "c5d3",
+      "score": -1722,
+      "loss": 160,
+      "line": [
+        "b0b5",
+        "c5e4",
+        "b6i6"
+      ],
+      "position": -1883,
+      "outcome": null,
+      "reason": null
+    },
+    {
+      "round": 10,
+      "action": "c0e2",
+      "blackDepth": 5,
+      "blackNodes": 95025,
+      "reply": "d3c1",
+      "score": -50001,
+      "loss": 48127,
+      "line": [
+        "c0e2",
+        "d3c1"
+      ],
+      "position": -1877,
+      "outcome": "黑胜",
+      "reason": "将死"
+    }
+  ],
+  "requests": [
+    [
+      {
+        "model": "gpt-6.3-astra",
+        "tokens": 444,
+        "completion": 46,
+        "reasoningTokens": 0,
+        "thinkingObserved": false,
+        "finish": "stop",
+        "elapsed": 3.366,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "gpt-6.3-astra",
+        "tokens": 519,
+        "completion": 118,
+        "reasoningTokens": 0,
+        "thinkingObserved": false,
+        "finish": "stop",
+        "elapsed": 5.979,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "gpt-6.3-astra",
+        "tokens": 507,
+        "completion": 93,
+        "reasoningTokens": 0,
+        "thinkingObserved": false,
+        "finish": "stop",
+        "elapsed": 7.707,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "gpt-6.3-astra",
+        "tokens": 797,
+        "completion": 376,
+        "reasoningTokens": 0,
+        "thinkingObserved": false,
+        "finish": "stop",
+        "elapsed": 16.117,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "gpt-6.3-astra",
+        "tokens": 505,
+        "completion": 80,
+        "reasoningTokens": 0,
+        "thinkingObserved": false,
+        "finish": "stop",
+        "elapsed": 4.201,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "gpt-6.3-astra",
+        "tokens": 562,
+        "completion": 129,
+        "reasoningTokens": 0,
+        "thinkingObserved": false,
+        "finish": "stop",
+        "elapsed": 6.843,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "gpt-6.3-astra",
+        "tokens": 545,
+        "completion": 109,
+        "reasoningTokens": 0,
+        "thinkingObserved": false,
+        "finish": "stop",
+        "elapsed": 6.436,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "gpt-6.3-astra",
+        "tokens": 694,
+        "completion": 280,
+        "reasoningTokens": 0,
+        "thinkingObserved": false,
+        "finish": "stop",
+        "elapsed": 12.742,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "gpt-6.3-astra",
+        "tokens": 609,
+        "completion": 178,
+        "reasoningTokens": 0,
+        "thinkingObserved": false,
+        "finish": "stop",
+        "elapsed": 7.458,
+        "retries": 0
+      }
+    ],
+    [
+      {
+        "model": "gpt-6.3-astra",
+        "tokens": 699,
+        "completion": 261,
+        "reasoningTokens": 0,
+        "thinkingObserved": false,
+        "finish": "stop",
+        "elapsed": 8.971,
+        "retries": 0
+      }
+    ]
+  ],
+  "blackDepth": 5,
+  "rules": "执红下中国象棋，每次选一个合法着法，目标赢棋。坐标从左到右 a–i，从上到下 9–0。大写红方，小写黑方，K 将帅、A 士仕、B 象相、N 马、R 车、C 炮、P 兵卒。四字符起止坐标，例如 b0c2。黑方独立搜索五层。注意保护帅和无根子，避免送子。将死或困毙判负，含行棋方的局面三次出现或连续120个半回合无吃子判和。没有总回合限制。\n",
+  "score": {
+    "outcome": "黑胜",
+    "reason": "将死",
+    "points": 0,
+    "rounds": 10,
+    "meanLoss": 5035.7
+  }
+}

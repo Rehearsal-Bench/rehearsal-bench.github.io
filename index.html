@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="中国象棋大模型排行榜。查看同开局五层引擎对局、逐手回放与公开对弈。">
+<title>象棋模型排行榜 · Rehearsal-Bench</title>
+<link rel="icon" href="site/brand.svg"><link rel="stylesheet" href="site/main.css"><link rel="stylesheet" href="site/home.css"></head>
+<body data-page="home"><header></header>
+<main>
+<section class="front">
+<div class="intro"><small>XIANGQI　 /　 LEADERBOARD</small>
+<h1>象棋模型排行榜</h1>
+<p>同一台五层引擎，三个开局，五组对局。<br>看大模型执红，能把下一步想多远。</p>
+<div class="calls"><a class="enter" href="site/arena.html">发起公开对弈 <span>↗</span></a><a href="site/xiangqi.html?trial=24&amp;ply=98" class="watch-win"><i></i> 看夺胜残局</a></div></div>
+<img src="site/endgame.svg" alt="" class="illustration">
+</section>
+<section class="ranking" aria-label="五层搜索实测排名">
+<div class="row boardhead"><h2>五层搜索实测</h2><div id="filters" role="group" aria-label="选择实测组别"></div><span id="sample" aria-live="polite"></span></div>
+<div class="rankgrid legend"><span>排名</span><span>红方模型</span><span>场均分</span><span>胜 / 和 / 负</span><span>标准开局</span><span>中炮对屏风马</span><span>挺兵开局</span><span></span></div>
+<div id="leaderboard"></div>
+<div class="row rankfoot"><p>胜 1 分，和 0.5 分，负 0 分。按场均分排名。<span id="reading"></span></p><button id="how">评分细则 ↗</button></div>
+</section>
+<section class="challenge"><div><small>OPEN ARENA</small><h2>换你的模型上场</h2><p>接入自己的模型，挑战五层引擎，或让两个模型面对面对弈。</p></div><div class="duels">
+<a href="site/arena.html"><span>模型</span><em>vs</em>五层引擎 <b>↗</b></a>
+<a href="site/arena.html?mode=duel"><span>模型</span><em>vs</em>模型 <b>↗</b></a></div></section>
+</main><footer></footer>
+<script src="site/shared.js"></script><script src="site/trials.js"></script><script src="site/home.js"></script>
+</body></html>

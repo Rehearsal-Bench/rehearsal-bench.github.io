@@ -1,0 +1,48 @@
+{
+  "model": "gpt-6.3-astra",
+  "blackDepth": 5,
+  "settings": {},
+  "returned": [
+    "gpt-6.3-astra"
+  ],
+  "scores": [
+    {
+      "outcome": "黑胜",
+      "reason": "将死",
+      "points": 0,
+      "rounds": 16,
+      "meanLoss": 3175.1875
+    },
+    {
+      "outcome": "黑胜",
+      "reason": "将死",
+      "points": 0,
+      "rounds": 17,
+      "meanLoss": 2961.705882352941
+    },
+    {
+      "outcome": "黑胜",
+      "reason": "将死",
+      "points": 0,
+      "rounds": 10,
+      "meanLoss": 5035.7
+    }
+  ],
+  "chess": {
+    "reward": 0,
+    "valid": 1,
+    "mean_points": 0,
+    "wins": 0,
+    "draws": 0,
+    "losses": 3,
+    "mean_rounds": 14.333333333333334
+  },
+  "sent": 45,
+  "responses": 43,
+  "decisions": 43,
+  "tokens": 24993,
+  "reasoningTokens": 0,
+  "truncated": 0,
+  "blackReplies": 43,
+  "nodes": 9425156
+}
