@@ -1,0 +1,16 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>自由对弈 · Rehearsal-Bench</title><link rel="icon" href="brand.svg"><link rel="stylesheet" href="main.css"></head>
+<body data-page="practice"><header></header><main>
+<div class="heading"><div><small>自由对弈 · 本地引擎</small><h1>自由对弈</h1></div><div class="controls"><a class="secondary" id="returnGame" href="xiangqi.html">← 返回实测回放</a>
+<select id="opening" aria-label="开局"><option value="1">中炮对屏风马</option><option value="0">标准初始局面</option><option value="2">挺兵开局</option></select>
+<button id="save">下载记录</button><button id="reset">重开</button></div></div>
+<div class="controls trials"><strong id="trialStatus">自由对弈</strong><span class="hint">你执红，黑方为三层引擎。「引擎自弈」会让本地引擎代走红方。此页不计入实测。</span></div>
+<div class="split">
+<section class="panel"><div class="row" style="margin-bottom:12px"><h2 id="turn"></h2><span class="badge" id="phase"></span></div>
+<div id="board"></div><p class="hint" id="prompt" style="margin-top:12px"></p></section>
+<div class="stack"><section class="panel"><div class="row"><h2>本地引擎建议</h2><button class="secondary" id="auto">引擎自弈</button></div>
+<p id="search" class="sub"></p><div id="options"></div><div id="inspect"></div></section>
+<section class="panel"><div class="row"><h2>实战记录</h2><span class="hint" id="loss"></span></div><div id="records"></div></section></div>
+</div>
+<p class="sub" style="margin-top:20px">走子规则与子力估值改编自 <a href="https://github.com/shibing624/chinese-chess-ai" target="_blank" rel="noreferrer"><u>shibing624/chinese-chess-ai ↗</u></a>。采用三层搜索，将死或困毙判负，三次重复或 120 个半回合无吃子判和，不另裁长将长捉。</p>
+</main><footer></footer>
+<script src="trials.js"></script><script src="shared.js"></script><script src="../tasks/xiangqi/environment/vendor/chess.js"></script><script src="../tasks/xiangqi/environment/vendor/ai.js"></script><script src="../tasks/xiangqi/environment/world.js"></script><script src="../engine/session.js"></script><script src="chess-board.js"></script><script src="xiangqi.js"></script></body></html>

@@ -1,0 +1,62 @@
+{
+  "model": "deepseek-v4.1-flash-1214",
+  "blackDepth": 5,
+  "settings": {
+    "thinking": {
+      "type": "enabled"
+    },
+    "reasoning_effort": "max"
+  },
+  "returned": [
+    "deepseek-v4-1-flash-1214-261214"
+  ],
+  "scores": [
+    {
+      "outcome": "黑胜",
+      "reason": "将死",
+      "points": 0,
+      "rounds": 25,
+      "meanLoss": 120.4
+    },
+    {
+      "outcome": "黑胜",
+      "reason": "将死",
+      "points": 0,
+      "rounds": 24,
+      "meanLoss": 111.04166666666667
+    },
+    {
+      "outcome": "黑胜",
+      "reason": "将死",
+      "points": 0,
+      "rounds": 18,
+      "meanLoss": 48.333333333333336
+    }
+  ],
+  "chess": {
+    "reward": 0,
+    "valid": 1,
+    "mean_points": 0,
+    "wins": 0,
+    "draws": 0,
+    "losses": 3,
+    "mean_rounds": 22.333333333333332
+  },
+  "sent": 69,
+  "responses": 68,
+  "decisions": 67,
+  "tokens": 3646284,
+  "reasoningTokens": 3613594,
+  "truncated": 1,
+  "blackReplies": 67,
+  "nodes": 10590305,
+  "observed": 68,
+  "rejectedUnconfirmed": 0,
+  "completionTokens": 3614197,
+  "group": 4,
+  "files": [
+    "49de6b56e5898793437f42aa5f393daacf4a2e74b142ff687627ef6507b08890",
+    "604502248935d1d2f66ff0fe3bf8dd5bb6e8c4b6a4a1c35d8c7e8e1315ae8179",
+    "814416ef519f9bbb4f26f72512da3a96b658909d291e6cc7be7764b9fd6d3816"
+  ]
+}

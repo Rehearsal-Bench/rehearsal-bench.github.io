@@ -1,0 +1,59 @@
+{
+  "model": "gpt-6.3-astra",
+  "blackDepth": 5,
+  "settings": {
+    "reasoning_effort": "high"
+  },
+  "returned": [
+    "gpt-6.3-astra"
+  ],
+  "scores": [
+    {
+      "outcome": "和棋",
+      "reason": "三次重复局面",
+      "points": 0.5,
+      "rounds": 22,
+      "meanLoss": 140.27272727272728
+    },
+    {
+      "outcome": "黑胜",
+      "reason": "将死",
+      "points": 0,
+      "rounds": 8,
+      "meanLoss": 271.75
+    },
+    {
+      "outcome": "黑胜",
+      "reason": "将死",
+      "points": 0,
+      "rounds": 16,
+      "meanLoss": 144.4375
+    }
+  ],
+  "chess": {
+    "reward": 0,
+    "valid": 1,
+    "mean_points": 0.16666666666666666,
+    "wins": 0,
+    "draws": 1,
+    "losses": 2,
+    "mean_rounds": 15.333333333333334
+  },
+  "sent": 57,
+  "responses": 46,
+  "decisions": 46,
+  "tokens": 215945,
+  "reasoningTokens": null,
+  "truncated": 0,
+  "blackReplies": 45,
+  "nodes": 8758497,
+  "observed": 45,
+  "rejectedUnconfirmed": 0,
+  "completionTokens": 99151,
+  "group": 2,
+  "files": [
+    "b6e5e37d5972caadce97d2ab51d1159e36b4f278296c96f12639437d683d41f5",
+    "402cfb455bc9c26960574c00582b85303f7a8d84b53ab7d7d2d9058a11ba4389",
+    "21ee86fb5cc21775a7af4b0b5a58461132b9cfdab69708bdee84df1973d5c38b"
+  ]
+}

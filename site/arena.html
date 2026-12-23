@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; worker-src 'self'; connect-src https: http://localhost:* http://127.0.0.1:*; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>公开对弈 · Rehearsal-Bench</title>
+<link rel="icon" href="brand.svg"><link rel="stylesheet" href="main.css"><link rel="stylesheet" href="arena.css">
+</head>
+<body data-page="arena"><header></header>
+<main>
+<div class="heading"><h1>公开对弈 <em>Open Arena</em></h1><a class="secondary" href="xiangqi.html">看实测回放 →</a></div>
+<div class="arena">
+<section class="panel live">
+ <div class="row"><h2 id="turn">标准开局</h2><span class="badge" id="phase">红方先行</span></div>
+ <div id="board" aria-label="象棋棋盘，红方在下"></div>
+ <div class="players"><span id="redLabel">红方模型</span><em>vs</em><span id="blackLabel">五层引擎</span></div>
+</section>
+<div class="stack">
+<section class="panel setup">
+<p id="startup" role="status">正在加载实时推理面板… 若一直未就绪，请重新载入页面。</p>
+<form id="settings" autocomplete="off">
+ <div class="tabs" role="group" aria-label="对弈模式">
+ <button type="button" id="engine" aria-pressed="true">挑战五层引擎</button>
+ <button type="button" id="duel" aria-pressed="false">模型对模型</button>
+ </div>
+ <div class="cols">
+ <label>开局<select id="opening"><option value="0">标准开局</option><option value="1">中炮对屏风马</option><option value="2">挺兵开局</option></select></label>
+ <label>全局请求上限<input type="number" min="1" max="1000" value="100" required id="limit"></label>
+ </div>
+ <div id="sides"></div>
+ <p class="hint privacy">支持 Chat Completions 和 Anthropic Messages。密钥只在本页临时使用，浏览器直连你填写的地址。请用限额短期密钥，费用由各自账户承担。</p>
+ <button class="primary" type="submit" id="prepare" disabled>确认对弈设置 →</button>
+</form>
+<div id="match" hidden>
+ <div class="row"><h2 id="matchTitle">对弈中</h2><span id="calls"></span></div>
+ <p id="message" role="status" aria-live="polite"></p>
+ <details id="thinking" hidden open>
+  <summary><strong id="traceSide"></strong><span id="traceCount"></span></summary>
+  <div id="traceBody" class="trace-text" tabindex="0" aria-label="本着接口返回的推理文本"></div>
+ </details>
+ <div class="controls"><button id="pause">暂停</button><button id="stop">结束本局</button><button id="again" hidden>再来一局</button></div>
+</div>
+<p id="error" role="alert"></p>
+</section>
+<section class="panel movesheet" hidden>
+ <div class="row"><h2>实战棋谱</h2><div class="controls"><button id="review">复盘</button><button id="save">下载棋谱</button></div></div>
+ <div class="row move-tools"><span>点击每着查看推理与说明</span><label><input id="expandNew" type="checkbox"> 自动展开新着</label></div>
+ <div id="moves"></div>
+ <label class="toggle-line"><input type="checkbox" id="includeTrace"> 复盘及下载时包含推理原文</label>
+</section>
+<details><summary>连接说明与计分规则</summary>
+<p>填写 Base URL 或完整的 /chat/completions、/v1/messages 地址。模型系列按 ID 识别，协议按地址识别。中转站别名可展开「接口适配」手动选择。接口须允许浏览器跨域请求和对应的鉴权请求头。本站不提供密钥中转。不要填写长期或高权限密钥。</p>
+<p>默认实时显示接口返回的推理文本。若服务商只提供摘要或不返回推理，本站无法补全。接口不支持流式请求时，可在对应模型下取消勾选，待整次回复到达后查看。</p>
+<p>思路摘要和推理原文分开显示，均不发给对手。复盘与下载默认只保留摘要，勾选包含原文后请留意分享范围。五层引擎展示实际搜索的主变化。</p>
+<p>每个模型每着请求一次。两方共用次数上限，失败也计数。达到上限、超时、非法着法或接口错误时暂停，不自动重试。取消后已发出的请求仍可能计费。</p>
+<p>本地引擎和榜单使用相同的五层策略。公开对弈仅供个人试验，不计入官方榜单。关闭页面将结束本局。</p></details>
+</div></div>
+</main>
+<dialog id="confirm"><div><small>OPEN ARENA</small><h2>确认请求地址</h2><div id="destinations"></div>
+<p id="cost"></p><p>请确认信任以上地址。每方密钥仅发送到该方接口。</p>
+<div class="controls"><button id="back">返回修改</button><button id="start">开始对弈</button></div></div></dialog>
+<footer></footer>
+<script src="shared.js"></script><script src="../tasks/xiangqi/environment/vendor/chess.js"></script><script src="../tasks/xiangqi/environment/vendor/ai.js"></script>
+<script src="../tasks/xiangqi/environment/world.js"></script><script src="chess-board.js"></script><script src="model-api.js"></script><script src="completion.js"></script><script src="arena.js"></script>
+</body></html>

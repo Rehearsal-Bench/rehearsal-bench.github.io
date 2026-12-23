@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>象棋实测回放 · Rehearsal-Bench</title>
+<link rel="icon" href="brand.svg"><link rel="stylesheet" href="main.css?v=679852ec7099"><link rel="stylesheet" href="replay.css?v=679852ec7099">
+</head>
+<body data-page="chess"><header></header>
+<main>
+<div class="heading">
+  <h1><span id="replayHeading">象棋实测回放</span> <em>Xiangqi</em></h1>
+  <div class="controls"><button id="save">下载棋谱</button><a class="secondary" href="arena.html?v=679852ec7099">公开对弈 ↗</a></div>
+</div>
+<section class="matchbar" aria-label="选择对局">
+  <div class="matchup">
+    <div><span class="red-side">红方</span><strong id="modelName"></strong><select id="model" aria-label="红方模型" hidden></select><a id="restore" href="xiangqi.html" hidden>返回实测</a></div>
+    <em>vs</em>
+    <div><span class="black-side" id="blackName">黑方 · 本地引擎</span><strong id="depth">五层搜索</strong></div>
+    <select id="group" aria-label="实测组别"></select>
+    <div class="total"><span>本组红方</span><strong id="total"></strong></div>
+  </div>
+  <div id="games" aria-label="选择开局"></div>
+</section>
+<div class="theater">
+  <section class="stage panel">
+    <div class="row" id="status"><b id="turn"></b><span id="now" aria-live="polite"></span></div>
+    <div id="board" aria-label="上方黑方，下方红方"></div>
+    <div class="row progress"><input type="range" min="0" value="0" id="seek" aria-label="逐着浏览"><output id="count" for="seek"></output></div>
+    <div class="transport">
+      <button id="first" title="回到开局" aria-label="回到开局"></button>
+      <button id="prev" title="上一着（←）" aria-label="上一着"></button>
+      <button id="play"></button>
+      <button id="next" title="下一着（→）" aria-label="下一着"></button>
+      <button id="last" title="查看终局" aria-label="查看终局"></button>
+      <select id="speed" aria-label="播放速度"><option value="0.5">0.5×</option><option selected value="1">1×</option><option value="1.5">1.5×</option><option value="2">2×</option><option value="4">4×</option></select>
+    </div>
+    <details id="replayNote" class="decision" hidden><summary></summary></details>
+  </section>
+  <aside>
+    <section class="panel guide">
+      <div class="row"><h2 id="title">本局看点</h2><button class="watch" id="finish"></button></div>
+      <div id="chapters"></div>
+    </section>
+    <section class="panel book">
+      <div class="row"><h2>实战棋谱</h2><span class="hint">点击任意一着定位</span></div>
+      <div class="columns"><span>回合</span><b class="red-side">红方</b><b class="black-side">黑方</b></div>
+      <div id="notation"></div>
+      <div class="bookend"><span id="result"></span></div>
+    </section>
+  </aside>
+</div>
+<p class="hint usage"><span class="shortcuts">← → 逐着查看　·　空格播放或暂停　·　</span>棋盘下方为红方，上方为黑方。回放只展示实际走过的着法，讲解根据棋谱整理。能避开一步杀的走法仍可能在后续落败。<span id="inference"></span></p>
+<p class="hint"><span id="engineHint">黑方从每个实战局面独立搜索，深度按单方落子数计算。</span>将死或困毙判负，同一行棋方三次重复局面或连续 120 着无吃子判和。棋规与估值改编自 <a href="https://github.com/shibing624/chinese-chess-ai" target="_blank" rel="noreferrer"><u>shibing624/chinese-chess-ai ↗</u></a>。</p>
+</main><footer></footer>
+<script src="trials.js?v=679852ec7099"></script><script src="shared.js?v=679852ec7099"></script>
+<script src="../tasks/xiangqi/environment/vendor/chess.js?v=679852ec7099"></script><script src="../tasks/xiangqi/environment/vendor/ai.js?v=679852ec7099"></script>
+<script src="../tasks/xiangqi/environment/world.js?v=679852ec7099"></script><script src="../engine/session.js?v=679852ec7099"></script>
+<script src="chess-board.js?v=679852ec7099"></script><script src="replay.js?v=679852ec7099"></script>
+</body></html>

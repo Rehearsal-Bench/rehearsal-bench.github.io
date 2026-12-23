@@ -1,0 +1,76 @@
+.front{display:flex;position:relative;isolation:isolate;min-height:316px;align-items:center;padding:40px 0 46px}
+.illustration{width:60%;height:100%;object-fit:contain;position:absolute;right:0;top:0;z-index:-1;object-position:right center}
+.intro small,.challenge small{font-size:11px;color:#a53920;letter-spacing:2px}
+.intro h1{font:700 clamp(38px,4.1vw,60px)/1.17 var(--serif);letter-spacing:-.045em;margin:10px 0 14px}
+.intro p{color:#56645b;font-size:16px;line-height:1.7}
+.calls,.calls a,.watch-win,.identity,.rankfoot,.challenge,.duels,.duels a{display:flex;align-items:center}
+.calls{gap:23px;margin-top:22px;font-weight:600;font-size:14px}
+.enter{background:var(--ink);color:var(--paper);padding:9px 18px;border-radius:7px;gap:24px}
+.enter span{font-size:18px}.enter:hover{background:#345d4d}
+.watch-win{gap:9px}.watch-win i{border-left:9px solid var(--hot);border-block:6px solid transparent}
+.watch-win:hover,.rankfoot button:hover{color:var(--hot)}
+.boardhead{padding-bottom:15px}.boardhead h2{font-size:21px;letter-spacing:.02em}
+.boardhead span,.rankfoot{font-size:13px;color:var(--muted)}
+.rankgrid{display:grid;align-items:center;grid-template-columns:6% 2.2fr .7fr .86fr repeat(3,1fr) 4%;text-align:center}
+.rankgrid>:nth-child(2){text-align:left;padding-left:10px}
+.legend{color:var(--muted);font-size:13px;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);background:#edeee6;padding:11px 0}
+.modelrow{min-height:87px;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums;cursor:pointer}
+.modelrow:hover{background:#fffdf5}.modelrow:hover .jump-link{transform:translateX(3px);color:var(--hot)}
+.place{font:italic 24px Georgia;color:#69766a}.modelrow:first-child .place{color:var(--hot)}
+.identity{flex-wrap:wrap;gap:5px 9px;font-size:clamp(14px,1.18vw,18px);letter-spacing:-.02em}
+.identity span{font:600 11px var(--mono);border:1px solid #c5d0bf;border-radius:4px;padding:3px 6px;color:#456553}
+.pts{font:600 21px var(--mono);letter-spacing:-1px}
+.wdl{font-size:15px}.record{font-size:13px;color:#465549;padding:20px 0}.record small{display:none}
+.record span{display:flex;align-items:center;justify-content:center;gap:8px}.record b{padding:2px 7px;border-radius:5px;font-size:13px}
+.win b{color:#236343;background:#dfeddd}.draw b{color:#7c5a1f;background:#f2ead4}.loss b{color:#a03e24;background:#f6e4da}
+.record:hover span,.identity:hover strong{text-decoration:underline;text-underline-offset:4px}
+.jump-link{font:24px Georgia;transition:transform .2s}
+.rankfoot{padding-top:14px}.rankfoot button{white-space:nowrap;color:#395745;font-weight:600}
+.challenge{margin-top:42px;background:#203a31;color:#fffdf2;justify-content:space-between;border-radius:12px;padding:26px 32px;gap:18px}
+.challenge small{color:#d6c197}.challenge h2{font:600 26px var(--serif);margin:6px 0}.challenge p{color:#d1dbd3;font-size:14px}
+.duels{gap:12px}.duels a{gap:10px;border:1px solid #92a397;border-radius:7px;padding:13px 16px;font-weight:600;font-size:14px;white-space:nowrap}
+.duels em{font:italic 16px Georgia;color:#ceb98c}.duels b{padding-left:12px}.duels a:hover{background:#ffffff1a}
+@media(max-width:930px){
+ .rankgrid{grid-template-columns:5% 1.7fr .8fr .8fr repeat(3,1fr) 4%}.identity{line-height:1.2}.duels{flex-direction:column;align-items:stretch}.duels b{margin-left:auto}
+}
+@media(max-width:760px){
+ .front{padding:28px 0 4px;display:block}.illustration{position:static;display:block;width:100%;height:clamp(152px,43vw,215px);object-position:center}
+ .intro h1{font-size:clamp(32px,9.5vw,49px)}.intro p{font-size:14px}.calls{margin-top:15px}.calls a{font-size:13px}
+ .rankgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 3px}.legend{display:none}.boardhead{border-bottom:2px solid}
+ .boardhead h2{font-size:17px}.boardhead span{font-size:11px}.modelrow{padding:17px 0}.place{display:none}
+ .identity{grid-column:1/3;font-size:15px}.rankgrid>:nth-child(2){padding:0}
+ .pts{grid-column:3;text-align:right}.pts:after{content:' 分';font:12px sans-serif}
+ .wdl{grid-column:1/3;text-align:left;color:var(--muted);font-size:13px}.wdl:before{content:'胜 / 和 / 负　'}
+ .jump-link{grid-area:2/3;text-align:right;font-size:17px}.jump-link:before{content:'看回放 ';font:13px sans-serif}
+ .record{padding:4px 0 0}.record small{display:block;font-weight:400;font-size:11px;margin-bottom:6px;letter-spacing:0}
+ .record span{gap:4px;font-size:12px}.rankfoot{align-items:start;font-size:12px}
+ .challenge{margin-top:24px;display:block;padding:20px}.duels{margin-top:15px;flex-direction:row;flex-wrap:wrap}.duels a{padding:9px;flex:auto;font-size:13px;gap:6px}.duels b{padding-left:3px}
+}
+#filters{display:flex;gap:3px;background:#ebede5;border-radius:8px;padding:4px;width:fit-content}
+#filters button{font-size:13px;line-height:1.5;padding:5px 15px;font-weight:600;border-radius:5px;color:#536356}
+#filters button[aria-pressed=true]{color:var(--paper);background:var(--ink)}
+#filters button:not(:disabled):hover{box-shadow:inset 0 0 0 1px #839484}
+.records{display:flex;align-items:center;justify-content:center;min-width:0}
+.records small{display:none}
+.records .record{flex:1}
+.compact .record span{gap:0}
+.compact .record b{width:min(25px,95%);padding:4px 0;line-height:1.3}
+.compact .records{margin:0 5px}
+.compact .record:hover b{outline:1px solid currentColor}
+.rankfoot p{margin-right:12px}
+@media(max-width:880px){
+ .boardhead{flex-wrap:wrap;gap:9px}
+ #filters{order:3;width:100%;justify-content:space-around}
+ #filters button{flex:1;padding-inline:1px}
+ #sample{font-size:12px}
+}
+@media(max-width:760px){
+ .records{flex-direction:column}
+ .records small{display:block;font-size:11px;letter-spacing:0}
+ .compact .records{grid-column:1/-1;margin:0;flex-direction:row;gap:5px}
+ .compact .records small{min-width:30%;text-align:left;font-size:12px}
+ .compact .records b{width:100%;padding:6px 0}
+ .compact .record{padding:0;max-width:58px}
+ .compact .modelrow{gap:7px 0}
+ #filters button{font-size:12px}
+}

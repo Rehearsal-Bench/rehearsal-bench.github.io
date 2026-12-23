@@ -1,0 +1,59 @@
+{
+  "model": "gpt-6.3-astra",
+  "blackDepth": 5,
+  "settings": {
+    "reasoning_effort": "high"
+  },
+  "returned": [
+    "gpt-6.3-astra"
+  ],
+  "scores": [
+    {
+      "outcome": "黑胜",
+      "reason": "将死",
+      "points": 0,
+      "rounds": 36,
+      "meanLoss": 204.80555555555554
+    },
+    {
+      "outcome": "黑胜",
+      "reason": "将死",
+      "points": 0,
+      "rounds": 31,
+      "meanLoss": 182.96774193548387
+    },
+    {
+      "outcome": "黑胜",
+      "reason": "将死",
+      "points": 0,
+      "rounds": 18,
+      "meanLoss": 162.83333333333334
+    }
+  ],
+  "chess": {
+    "reward": 0,
+    "valid": 1,
+    "mean_points": 0,
+    "wins": 0,
+    "draws": 0,
+    "losses": 3,
+    "mean_rounds": 28.333333333333332
+  },
+  "sent": 85,
+  "responses": 85,
+  "decisions": 85,
+  "tokens": 681539,
+  "reasoningTokens": 504791,
+  "truncated": 0,
+  "blackReplies": 85,
+  "nodes": 11081682,
+  "observed": 85,
+  "rejectedUnconfirmed": 0,
+  "completionTokens": 507888,
+  "group": 5,
+  "files": [
+    "3f12ed83fe8e89e52f36093d36d3c606a6ef2081cbaf04d4b0d5446de1805f32",
+    "d01ef3c83c12e26ec329b704c5996895274d294fa986f060c90ff743891b040e",
+    "8b2015a1e74319cb912f19ffc2ab338314ed25c127ea62eafd3e4b988df716b5"
+  ]
+}

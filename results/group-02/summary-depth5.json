@@ -1,0 +1,62 @@
+{
+  "model": "deepseek-v4.1-flash-1214",
+  "blackDepth": 5,
+  "settings": {
+    "thinking": {
+      "type": "enabled"
+    },
+    "reasoning_effort": "max"
+  },
+  "returned": [
+    "deepseek-v4-1-flash-1214-261214"
+  ],
+  "scores": [
+    {
+      "outcome": "红胜",
+      "reason": "将死",
+      "points": 1,
+      "rounds": 69,
+      "meanLoss": 76.82608695652173
+    },
+    {
+      "outcome": "黑胜",
+      "reason": "将死",
+      "points": 0,
+      "rounds": 14,
+      "meanLoss": 166.92857142857142
+    },
+    {
+      "outcome": "和棋",
+      "reason": "三次重复局面",
+      "points": 0.5,
+      "rounds": 62,
+      "meanLoss": 913.258064516129
+    }
+  ],
+  "chess": {
+    "reward": 1,
+    "valid": 1,
+    "mean_points": 0.5,
+    "wins": 1,
+    "draws": 1,
+    "losses": 1,
+    "mean_rounds": 48.333333333333336
+  },
+  "sent": 149,
+  "responses": 147,
+  "decisions": 145,
+  "tokens": 9432958,
+  "reasoningTokens": 9360341,
+  "truncated": 2,
+  "blackReplies": 144,
+  "nodes": 16452731,
+  "observed": 147,
+  "rejectedUnconfirmed": 0,
+  "completionTokens": 9361646,
+  "group": 2,
+  "files": [
+    "a1087128308989d909244ef2cb1f5de60809350a8165ddc8eae756fd50c8d2c5",
+    "29374ec181e4ba71a360938a22ec50dc6d677d6e1e5b40eeab5da270ffd6d878",
+    "937b8d59b17dacaf4df5b4e3ce95cdd781a192fd8b0924387eb9c7fd8baa9bd1"
+  ]
+}

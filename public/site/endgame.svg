@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 330">
+<defs>
+ <linearGradient id="mist" x2="0" y2="1"><stop stop-color="#859b87"/><stop offset="1" stop-color="#e8e6d7"/></linearGradient>
+ <linearGradient id="edge" x2="0" y2="1"><stop stop-color="#ffedbf"/><stop offset=".42" stop-color="#edcb94"/><stop offset="1" stop-color="#9b6634"/></linearGradient>
+ <linearGradient id="wood" x1=".2" x2=".9" y2="1"><stop stop-color="#ffefc8"/><stop offset=".5" stop-color="#f7dfae"/><stop offset="1" stop-color="#e4bc7c"/></linearGradient>
+ <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".25" stop-color="white"/><stop offset=".88" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+ <mask id="side"><rect width="650" height="330" fill="url(#fade)"/></mask>
+ <radialGradient id="v"><stop offset=".54" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+ <mask id="fog"><ellipse cx="330" cy="183" rx="340" ry="151" fill="url(#v)"/></mask>
+ <filter id="grain"><feTurbulence baseFrequency=".42" numOctaves="3" stitchTiles="stitch"/></filter>
+ <filter id="shadow" x="-70%" y="-80%" width="260%" height="300%"><feGaussianBlur stdDeviation="6"/></filter>
+ <g id="stone"><ellipse cy="25" cx="5" rx="68" ry="62" fill="#563315" opacity=".32" filter="url(#shadow)"/>
+ <path d="M-66 0v13a66 66 0 1 0 132 0V0" fill="url(#edge)" stroke="#9c743f" stroke-width="1.4"/>
+ <circle r="66" fill="url(#wood)" stroke="#ad7d46" stroke-width="1.4"/>
+ <circle r="63.5" fill="none" stroke="#fff0cc" stroke-width="2"/>
+ <circle r="57" fill="none" stroke="currentColor" stroke-width="1.25"/>
+ <circle r="53" fill="none" stroke="currentColor" stroke-width="2.8"/>
+ </g>
+</defs>
+<g mask="url(#side)">
+<circle cx="432" cy="91" r="56" fill="#dc5a37"/>
+<path fill="url(#mist)" opacity=".53" d="M0 169L90 129 104 132 130 110 150 116 197 71 212 94 223 90 238 109 246 103 273 134 311 85 326 101 337 91 367 111 392 103 423 114 455 99 487 122 550 64 565 88 581 77 639 120 650 112V185H0Z"/>
+<path fill="url(#mist)" d="M0 151L53 141 80 145 101 129 143 138 178 108 203 137 225 127 253 148 286 125 303 137 340 115 361 128 391 122 418 144 473 125 501 89 516 105 544 93 572 128 586 122 626 143 655 124V175H0Z"/>
+<g stroke="#334c42" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M254 62q8 -2 15 6q4 -10 15 -12m-60 27q7 -2 12 3q2 -7 10 -8m46 -5q5 -1 8 3q3 -5 8 -7"/></g>
+<g mask="url(#fog)"><path d="M0 154L650 149V338H0Z" fill="#eee1c7"/>
+<g fill="none" stroke="#836a48" stroke-opacity=".68" stroke-width="1.25">
+<path d="M-10 169L700 149M-10 208L700 171M-10 267L700 202M-10 352L700 250M100 365L710 301M-50 301L216 151M86 326L274 151M236 336L332 151M407 338L390 151M591 338L448 151M733 312L506 151M70 200L402 291M397 187L167 326"/>
+</g></g>
+</g>
+<g color="#223e33" fill="#253c31" font-family="STKaiti,Kaiti SC,KaiTi,serif" font-weight="bold" text-anchor="middle">
+<g transform="translate(466 152) scale(.88 .71)"><use href="#stone"/><text y="25" font-size="78" transform="rotate(7)">將</text></g>
+<g transform="translate(173 195) scale(.68 .53)"><use href="#stone"/><text y="25" font-size="78" transform="rotate(-10)">卒</text></g>
+<g transform="translate(325 209) scale(1.34 1.09)" color="#ad3019"><use href="#stone"/><text y="26" font-size="79" transform="rotate(-10)" fill="#ab301b">車</text></g>
+</g>
+<path d="M399 81H515M447 86H558M60 117H170M42 121H124" stroke="#f8f7f1" stroke-width="3" stroke-linecap="round" opacity=".75"/>
+<rect x="45" y="35" width="562" height="291" filter="url(#grain)" opacity=".092" mask="url(#fog)"/>
+</svg>
